@@ -14,8 +14,8 @@
 <br> **Точка зрения:** начальник технической поддержки
 <br> **Цель моделирования:** повышение качества процессов технической поддержки программных продуктов на основе разработки специального информационного обеспечения.
 
-<br>
+
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/model.png)
 
-<br>
+
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/model(1).png)
