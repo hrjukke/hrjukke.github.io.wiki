@@ -15,7 +15,9 @@
 <br> **Цель моделирования:** повышение качества процессов технической поддержки программных продуктов на основе разработки специального информационного обеспечения.
 
 
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/model.png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/1.png)
 
 
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/model(1).png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/2.png)
+
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/3.png)
