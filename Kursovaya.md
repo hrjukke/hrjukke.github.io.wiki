@@ -14,10 +14,31 @@
 <br> **Точка зрения:** начальник технической поддержки
 <br> **Цель моделирования:** повышение качества процессов технической поддержки программных продуктов на основе разработки специального информационного обеспечения.
 
+<br> Блок А-0
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А0.png)
 
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/33.png)
+<br> Блоки А1-А4
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А1-4.png)
+
+<br>Блоки А11-А14
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А11.png)
+
+<br>Блоки А21-А24
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А21.png)
+
+<br>Блоки А31-А34
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А31.png)
+
+<br>Блоки А321-А324
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/A321-324.png)
+
+<br>Блоки А41-А44
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/A41-44.png)
+
+<br>DFD для A31
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/DFD31.png)
+
+<br>DFD для A321
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/DFDA321.png)
 
 
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/11.png)
-
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/22.png)
