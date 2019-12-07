@@ -1,5 +1,6 @@
-## Курсовая работа
+# Курсовая работа
 
+## Лабораторная работа 4
 <br> **Тема ВКР:** разработка информационного обеспечения систем технической поддержки программных продуктов
 <br> **Объект исследований:** системы технической поддержки программных продуктов
 <br> **Предмет исследований:** процессы систем технической поддержки программных продуктов
@@ -14,31 +15,61 @@
 <br> **Точка зрения:** начальник технической поддержки
 <br> **Цель моделирования:** повышение качества процессов технической поддержки программных продуктов на основе разработки специального информационного обеспечения.
 
-<br> Блок А-0
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А0.png)
+<br> **Создание контекстной диаграммы уровня А0 с 4 блоками**
+<br> Ветка А0:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.1png)
+<br> <i>Прим.: под средствами информационной поддержки 
+понимается совокупность нескольких средств: система helpdesk и СУБД для анализа заявок.</i>
+<br> **Декомпозиция автоматизируемых блоков до уровня, прямо сопоставляемого с программными модулями**
+<br> <i>Прим.: для удобства, блоки, в дальнейшей декомпозируемые на DFD, выделены розовым.</i>
 
-<br> Блоки А1-А4
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А1-4.png)
+<br> Ветка А1:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.11.png)
 
-<br>Блоки А11-А14
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А11.png)
+<br> Ветка А2:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.12.png)
 
-<br>Блоки А21-А24
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А21.png)
+<br> Ветка А3:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.13.png)
 
-<br>Блоки А31-А34
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/А31.png)
+<br> Ветка А4:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.14.png)
 
-<br>Блоки А321-А324
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/A321-324.png)
+<br> Ветка А32:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a32.png)
 
-<br>Блоки А41-А44
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/A41-44.png)
+Лабораторная работа 5
 
-<br>DFD для A31
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/DFD31.png)
+<br> Определение основных средств автоматизации:
+* Определение конфигурации технических средств (рабочие станции, серверы, другое оборудование) - Рабочие станции (ПК), сервер.
+* Определение конфигурации программных средств (одноуровневые, многоуровневые, встроенные, распределенные) - Многоуровневая.
+* Определение допустимых видов хранилищ и их размещения - ПО на сервере, память на рабочих станциях.
 
-<br>DFD для A321
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/DFDA321.png)
+<br> Декомпозиция всех автоматизируемых блоков до DFD
 
+<br> DFD для блока А31:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.13.1.png)
+
+<br> DFD для блока А321:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a321.png)
+
+<br> DFD для блока А322:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a322.png)
+
+<br> DFD для блока А324:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a324.png)
+
+<br> DFD для блока А33:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a33)
+
+<br> DFD для блока А41:
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a41)
+
+* Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки)
+
+* Определение типа каждого хранилища в DFD (файл, таблица БД, структура в памяти, внешний сервис) - БД.
+
+
+## Лабораторная работа 6
 
