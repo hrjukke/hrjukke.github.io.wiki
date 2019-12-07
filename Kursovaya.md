@@ -20,7 +20,7 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.png)
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/0.1png)
 <br> <i>Прим.: под средствами информационной поддержки 
-понимается совокупность нескольких средств: система helpdesk и СУБД для анализа заявок.</i>
+понимается совокупность нескольких средств: система servicedesk и СУБД для анализа заявок.</i>
 <br> **Декомпозиция автоматизируемых блоков до уровня, прямо сопоставляемого с программными модулями**
 <br> <i>Прим.: для удобства, блоки, в дальнейшей декомпозируемые на DFD, выделены розовым.</i>
 
@@ -61,10 +61,10 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a324.png)
 
 <br> DFD для блока А33:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a33)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a33.png)
 
 <br> DFD для блока А41:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a41)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/a41.png)
 
 * Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки)
 
