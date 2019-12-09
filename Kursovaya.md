@@ -74,8 +74,12 @@
 
 ## Лабораторная работа 6
 
-<br> ERD для всех потоков:
+<br> ERD для всех потоков: 
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/ppmatinf.png)
-
+Код
 <br> ERD для всех ролей:
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/roles.png)
+Код
+<br> ERD для всех модулей: 
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/.png)
+Код
