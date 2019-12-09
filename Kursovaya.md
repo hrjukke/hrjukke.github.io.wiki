@@ -59,7 +59,7 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/d322.png)
 
 <br> DFD для блока А324:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/d324.png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/b324_2.png)
 
 <br> DFD для блока А33:
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/d33.png)
