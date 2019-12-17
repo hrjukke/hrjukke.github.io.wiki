@@ -83,3 +83,5 @@
 <br> ERD для всех модулей: [Код 1](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod1) [Код 2](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod2) 
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod11.png)
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod22.png)
+
+<br>[Отчет по курсовой работе](https://github.com/hrjukke/hrjukke.github.io/blob/master/слученковакурс.docx)
