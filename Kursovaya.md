@@ -78,7 +78,7 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/dp1.png)
 
 <br> ERD для всех ролей: [Код](https://github.com/hrjukke/hrjukke.github.io/blob/master/dr) 
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/roles.png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/Eroles.png)
 
 <br> ERD для всех модулей: [Код 1](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod1) [Код 2](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod2) 
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod11.png)
