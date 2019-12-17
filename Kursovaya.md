@@ -84,4 +84,4 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod11.png)
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod22.png)
 
-<br>[Отчет по курсовой работе](https://github.com/hrjukke/hrjukke.github.io/blob/master/слученковакурс.docx)
+<br>[Отчет по курсовой работе](https://github.com/hrjukke/hrjukke.github.io/blob/master/слученковакурс11.docx)
