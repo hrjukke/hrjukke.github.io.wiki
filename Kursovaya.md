@@ -18,7 +18,7 @@
 <br> **Создание контекстной диаграммы уровня А0 с 4 блоками**
 <br> Ветка А0:
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/().png)
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(1).png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/prim.png)
 <br> <i>Прим.: под средствами информационной поддержки 
 понимается несколько средств: система servicedesk и СУБД для анализа заявок.</i>
 <br> **Декомпозиция автоматизируемых блоков до уровня, прямо сопоставляемого с программными модулями**
@@ -31,10 +31,10 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(3).png)
 
 <br> Ветка А3:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(4).png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/AAA3.png)
 
 <br> Ветка А4:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(11).png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/AAA4.png)
 
 <br> Ветка А32:
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(6).png)
@@ -62,10 +62,10 @@
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(9).png)
 
 <br> DFD для блока А33:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(10).png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/AAA33.png)
 
 <br> DFD для блока А41:
-![](https://github.com/hrjukke/hrjukke.github.io/blob/master/(12).png)
+![](https://github.com/hrjukke/hrjukke.github.io/blob/master/AAA41.png)
 
 * Определение типа каждого блока в DFD (экранная форма, печатная форма, модуль обработки)
 
