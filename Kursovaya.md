@@ -1,6 +1,6 @@
 # Курсовая работа
 
-<br>[Отчет по курсовой работе](https://github.com/hrjukke/hrjukke.github.io/blob/master/KursovayaSluchenkova2.pdf)
+<br>[Отчет по курсовой работе](https://github.com/hrjukke/hrjukke.github.io/blob/master/KursovayaSluchenkova3.pdf)
 
 ## Лабораторная работа 4
 <br> **Тема ВКР:** разработка информационного обеспечения систем технической поддержки программных продуктов
