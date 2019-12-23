@@ -73,8 +73,6 @@
 
 * Определение типа каждого хранилища в DFD (файл, таблица БД, структура в памяти, внешний сервис) - БД.
 
-<br> Расчеты показателей находятся в отчете по курсовой работе.
-
 ## Лабораторная работа 6
 
 <br> ERD для всех потоков: [Код](https://github.com/hrjukke/hrjukke.github.io/blob/master/ddddd) 
@@ -86,4 +84,6 @@
 <br> ERD для всех модулей: [Код 1](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod1) [Код 2](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod2) 
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod11.png)
 ![](https://github.com/hrjukke/hrjukke.github.io/blob/master/kod22.png)
+
+<br> Расчеты показателей находятся в отчете по курсовой работе.
 
